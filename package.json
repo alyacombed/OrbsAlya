@@ -1,0 +1,41 @@
+{
+  "name": "alya",
+  "version": "1.0.0",
+  "description": "Alya faz suas missões do Discord para você: aceita, completa e resgata quests enquanto você fica AFK. Sem token.",
+  "main": "main.js",
+  "author": "premi",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "electron": "^44.13.3"
+  },
+  "build": {
+    "appId": "com.premi.alya",
+    "productName": "Alya",
+    "directories": { "output": "dist" },
+    "files": [
+      "main.js",
+      "preload.js",
+      "alya-engine.js",
+      "renderer/**/*",
+      "icon.png",
+      "NOTICE",
+      "LICENSE",
+      "package.json"
+    ],
+    "win": {
+      "icon": "icon.png",
+      "target": [
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "portable": { "artifactName": "Alya.exe" }
+  }
+}

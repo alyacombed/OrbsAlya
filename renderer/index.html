@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light" data-motion="on" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;" />
+  <title>Alya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z" fill="currentColor"/></symbol>
+    <symbol id="i-orb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 6.5l4 5.5-4 5.5-4-5.5z" fill="currentColor"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-min" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 6h18v4H3zM12 6v14M12 6C9 6 7.5 4.8 7.5 3.4S9.4 1.6 12 6zm0 0c3 0 4.5-1.2 4.5-2.6S14.6 1.6 12 6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5l9 16.5H3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9.5v4.5M12 17h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="6" width="3.5" height="12" rx="1.2" fill="currentColor"/><rect x="13.5" y="6" width="3.5" height="12" rx="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-skip" viewBox="0 0 24 24"><path d="M6 5l9 7-9 7z" fill="currentColor"/><rect x="16.5" y="5" width="2.5" height="14" rx="1" fill="currentColor"/></symbol>
+    <symbol id="i-repair" viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6l-3 3-3-3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9.5l3 3-3 3M12.5 15.5H17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="3.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="3.5" y="13.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="13.5" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 4.5V10H9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 8v4.5l3 1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6M10 19a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 15V3M7.5 7.5L12 3l4.5 4.5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-import" viewBox="0 0 24 24"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-directive" viewBox="0 0 24 24"><path d="M12 2.5l8.5 4.9v9.2L12 21.5l-8.5-4.9V7.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 15V5a2 2 0 0 1 2-2h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.8 6.4C8.4 5.7 9.9 5.3 12 5.3s3.6.4 5.2 1.1c1.7 3 2.5 6.3 2.2 9.6-1.2 1-2.6 1.7-4.1 2.1l-.9-1.5c.7-.3 1.3-.6 1.9-1-2.8 1.3-6 1.3-8.8 0 .6.4 1.2.7 1.9 1l-.9 1.5c-1.5-.4-2.9-1.1-4.1-2.1-.3-3.3.5-6.6 2.2-9.6zM9 11.2a1.7 2 0 1 0 0 4 1.7 2 0 0 0 0-4zM15 11.2a1.7 2 0 1 0 0 4 1.7 2 0 0 0 0-4z" fill="currentColor"/></symbol>
+  </svg>  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="titlebar">
+    <div class="brand">
+      <span class="brand-mark"><svg class="icon"><use href="#i-spark"/></svg></span>
+      <span class="brand-name">Alya</span>
+      <span class="brand-tag" id="version">v1.0.0</span>
+    </div>
+    <div class="titlebar-actions">
+      <button id="btn-github" class="github-btn" type="button" title="github.com/alyacombed">
+        <svg class="icon"><use href="#i-export"/></svg>
+        <span id="btn-github-label">GitHub</span>
+      </button>
+      <div class="orbs-chip" id="orbs-chip">
+        <img src="assets/orbs.gif" alt="" class="orbs-gif" />
+        <span class="orbs-chip-value" id="orbs-now">0</span>
+        <span class="orbs-chip-label" id="orbs-now-label">Orbs agora</span>
+      </div>
+      <button id="btn-notifications" class="icon-btn" type="button" title="Notificações">
+        <svg class="icon"><use href="#i-bell"/></svg>
+        <span class="badge hidden" id="notif-badge">0</span>
+      </button>
+      <button id="btn-settings-shortcut" class="icon-btn" type="button" title="Configurações"><svg class="icon"><use href="#i-settings"/></svg></button>
+      <button id="lang-btn" class="icon-btn" type="button" title="Mudar idioma"><svg class="icon"><use href="#i-globe"/></svg><span id="lang-code">PT</span></button>
+      <button id="btn-min" class="icon-btn" type="button" aria-label="Minimizar"><svg class="icon"><use href="#i-min"/></svg></button>
+      <button id="btn-close" class="icon-btn danger" type="button" aria-label="Fechar"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="sidebar" role="navigation">
+      <button class="nav-item active" data-view="dashboard" type="button"><svg class="icon"><use href="#i-grid"/></svg><span id="nav-dashboard">Painel</span></button>
+      <button class="nav-item" data-view="quests" type="button"><svg class="icon"><use href="#i-list"/></svg><span id="nav-quests">Missões</span></button>
+      <button class="nav-item" data-view="orbs" type="button"><svg class="icon"><use href="#i-orb"/></svg><span id="nav-orbs">Orbs</span></button>
+      <button class="nav-item" data-view="history" type="button"><svg class="icon"><use href="#i-history"/></svg><span id="nav-history">Histórico</span></button>
+      <button class="nav-item" data-view="stats" type="button"><svg class="icon"><use href="#i-chart"/></svg><span id="nav-stats">Estatísticas</span></button>
+      <button class="nav-item" data-view="console" type="button"><svg class="icon"><use href="#i-terminal"/></svg><span id="nav-console">Console</span></button>
+      <button class="nav-item" data-view="settings" type="button"><svg class="icon"><use href="#i-settings"/></svg><span id="nav-settings">Configurações</span></button>
+      <div class="sidebar-foot"><span class="conn-dot" id="conn-dot"></span><span id="conn-text">Desconectado</span></div>
+    </nav>
+
+    <main class="content">
+      <section class="view active" id="view-dashboard">
+        <div class="view-head">
+          <div><h1 class="view-title" id="dash-title">Painel</h1><p class="view-sub" id="dash-sub">Visão geral do Alya</p></div>
+          <span class="state-pill" id="state-pill">Pronta</span>
+        </div>
+        <div class="dash-top">
+          <section class="panel status" id="status">
+            <div class="panel-head">
+              <h2 class="section-title" id="farming-title">Farming quests</h2>
+              <span class="status-pill" id="status-pill">Pronta</span>
+            </div>
+            <div class="status-head">
+              <span class="beacon" id="beacon"></span>
+              <div class="status-copy"><h1 id="status-text">Pronta para começar</h1><p id="status-hint">Abra o Discord e clique em Iniciar.</p></div>
+            </div>
+            <div class="ring-row">
+              <div class="ring" id="ring"><span id="ring-text">0%</span></div>
+              <div class="facts">
+                <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-check"/></svg></span><span class="fact-body"><span class="fact-value" id="fact-quest">0/0</span><small id="fact-quest-label">quests</small></span></div>
+                <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-gift"/></svg></span><span class="fact-body"><span class="fact-value" id="fact-claimed">0</span><small id="fact-claimed-label">resgatadas</small></span></div>
+                <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-warn"/></svg></span><span class="fact-body"><span class="fact-value" id="fact-manual">0</span><small id="fact-manual-label">manuais</small></span></div>
+              </div>
+            </div>
+            <div class="current">
+              <div class="current-row"><span class="current-name" id="current-quest">—</span><span class="current-eta" id="current-eta"></span></div>
+              <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
+              <div class="current-meta"><span id="current-progress">0/0s</span></div>
+            </div>
+          </section>          <div class="stat-grid">
+            <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-check"/></svg></span><span class="stat-value" id="dash-quests-done">0</span><span class="stat-label" id="dash-quests-done-label">Missões concluídas</span></div>
+            <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-list"/></svg></span><span class="stat-value" id="dash-quests-available">0</span><span class="stat-label" id="dash-quests-available-label">Missões disponíveis</span></div>
+            <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-play"/></svg></span><span class="stat-value" id="dash-quests-running">0</span><span class="stat-label" id="dash-quests-running-label">Missões em andamento</span></div>
+            <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-warn"/></svg></span><span class="stat-value" id="dash-quests-unavailable">0</span><span class="stat-label" id="dash-quests-unavailable-label">Missões indisponíveis</span></div>
+            <div class="stat-card accent"><span class="stat-icon"><svg class="icon"><use href="#i-orb"/></svg></span><span class="stat-value" id="dash-orbs-current">0</span><span class="stat-label" id="dash-orbs-current-label">Orbs atuais</span></div>
+            <div class="stat-card accent"><span class="stat-icon"><svg class="icon"><use href="#i-spark"/></svg></span><span class="stat-value" id="dash-orbs-potential">0</span><span class="stat-label" id="dash-orbs-potential-label">Orbs potenciais</span></div>
+            <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-gift"/></svg></span><span class="stat-value" id="dash-orbs-gained">0</span><span class="stat-label" id="dash-orbs-gained-label">Orbs ganhos na sessão</span></div>
+            <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-history"/></svg></span><span class="stat-value" id="dash-uptime">—</span><span class="stat-label" id="dash-uptime-label">Tempo de execução</span></div>
+          </div>
+        </div>
+
+        <div class="dash-bottom">
+          <section class="panel activity">
+            <div class="panel-head"><h2 class="section-title" id="activity-title">Atividade recente</h2></div>
+            <div class="activity-list" id="activity-list"><p class="muted-line" id="activity-empty">Nada por aqui ainda.</p></div>
+          </section>
+          <section class="panel chart-panel">
+            <div class="panel-head"><h2 class="section-title" id="orbs-chart-title">Evolução das Orbs</h2><span class="chart-tag" id="orbs-chart-tag">0</span></div>
+            <div class="chart" id="orbs-chart"></div>
+          </section>
+        </div>
+
+        <section class="controls">
+          <button id="btn-start" class="btn primary" type="button"><svg class="icon"><use href="#i-play"/></svg><span id="btn-start-label">Iniciar</span></button>
+          <button id="btn-pause" class="btn" type="button" disabled><svg class="icon"><use href="#i-pause"/></svg><span id="btn-pause-label">Pausar</span></button>
+          <button id="btn-stop" class="btn" type="button" disabled><svg class="icon"><use href="#i-stop"/></svg><span id="btn-stop-label">Encerrar</span></button>
+          <button id="btn-skip" class="btn" type="button" disabled><svg class="icon"><use href="#i-skip"/></svg><span id="btn-skip-label">Pular quest</span></button>
+          <button id="btn-repair" class="btn" type="button" disabled><svg class="icon"><use href="#i-repair"/></svg><span id="btn-repair-label">Reparar</span></button>
+          <button id="btn-diagnose" class="btn" type="button"><svg class="icon"><use href="#i-directive"/></svg><span id="btn-diagnose-label">Diagnosticar</span></button>
+        </section>
+      </section>      <section class="view" id="view-quests">
+        <div class="view-head">
+          <div><h1 class="view-title" id="quests-title">Missões</h1><p class="view-sub" id="quests-sub">Acompanhe todas as missões do Discord</p></div>
+          <div class="view-actions">
+            <div class="search"><svg class="icon"><use href="#i-search"/></svg><input id="quest-search" type="text" placeholder="Pesquisar missão" /></div>
+            <button id="btn-quest-refresh" class="icon-btn bordered" type="button" title="Atualizar"><svg class="icon"><use href="#i-refresh"/></svg></button>
+          </div>
+        </div>
+        <div class="chip-row" id="quest-filters">
+          <button class="chip active" data-qfilter="all" type="button">Todas</button>
+          <button class="chip" data-qfilter="available" type="button">Disponíveis</button>
+          <button class="chip" data-qfilter="running" type="button">Em andamento</button>
+          <button class="chip" data-qfilter="done" type="button">Concluídas</button>
+          <button class="chip" data-qfilter="unavailable" type="button">Indisponíveis</button>
+          <button class="chip" data-qfilter="error" type="button">Com erro</button>
+        </div>
+        <div class="quest-list" id="quest-list"></div>
+        <div class="empty-state hidden" id="quest-empty"><svg class="icon"><use href="#i-list"/></svg><p>Nenhuma missão encontrada.</p></div>
+      </section>
+
+      <section class="view" id="view-orbs">
+        <div class="view-head">
+          <div><h1 class="view-title" id="orbs-page-title">Orbs</h1><p class="view-sub" id="orbs-page-sub">Saldo, recompensas e histórico</p></div>
+          <span class="state-pill" id="orbs-page-state">0 ◆</span>
+        </div>
+        <div class="orbs-page-grid">
+          <section class="panel orbs" id="orbs">
+            <div class="panel-head"><h2 class="section-title" id="orbs-title">Resumo</h2><span class="orbs-badge"><svg class="icon"><use href="#i-orb"/></svg></span></div>
+            <div class="orbs-compare">
+              <div class="orb-tile"><span class="orb-cap" id="orbs-card-now-label">atual</span><span class="orb-value" id="orbs-card-now">0</span></div>
+              <div class="orb-mid"><svg class="icon arrow"><use href="#i-arrow"/></svg><span class="orb-diff" id="orbs-diff">+0</span></div>
+              <div class="orb-tile highlight"><span class="orb-cap" id="orbs-projected-label">potencial</span><span class="orb-value" id="orbs-projected">0</span></div>
+            </div>
+            <div class="orbs-progress"><div class="orbs-progress-fill" id="orbs-progress-fill"></div></div>
+            <p class="orbs-note" id="orbs-note">Faltam <strong id="orbs-remaining">0</strong> Orbs para o total.</p>
+            <div class="orbs-base">
+              <label for="orbs-base-input" id="orbs-base-label">Seus Orbs atuais</label>
+              <div class="orbs-base-row"><input id="orbs-base-input" type="number" min="0" step="1" inputmode="numeric" /><button id="orbs-base-save" class="btn tiny" type="button">Salvar</button></div>
+            </div>
+          </section>
+
+          <section class="panel goal-panel">
+            <div class="panel-head"><h2 class="section-title" id="goal-title">Meta de Orbs</h2><span class="orbs-badge soft"><svg class="icon"><use href="#i-spark"/></svg></span></div>
+            <div class="goal-row"><input id="orbs-goal-input" type="number" min="0" step="1" inputmode="numeric" /><button id="orbs-goal-save" class="btn tiny" type="button">Definir</button></div>
+            <div class="bar goal-bar"><div class="bar-fill" id="orbs-goal-bar"></div></div>
+            <p class="orbs-note" id="orbs-goal-text">Nenhuma meta definida.</p>
+            <div class="mini-stats">
+              <div><span id="orbs-gained-session">0</span><small>ganhos na sessão</small></div>
+              <div><span id="orbs-diff-page">0</span><small>faltando</small></div>
+            </div>
+          </section>
+
+          <section class="panel chart-panel wide">
+            <div class="panel-head"><h2 class="section-title" id="orbs-history-chart-title">Evolução das Orbs</h2></div>
+            <div class="chart" id="orbs-page-chart"></div>
+          </section>
+
+          <section class="panel history-panel wide">
+            <div class="panel-head"><h2 class="section-title" id="orbs-history-title">Histórico de saldo</h2><button id="btn-clear-orbs-history" class="tool-btn" type="button">Limpar</button></div>
+            <div class="history-list" id="orbs-history-list"></div>
+          </section>
+        </div>
+      </section>      <section class="view" id="view-history">
+        <div class="view-head">
+          <div><h1 class="view-title" id="history-title">Histórico</h1><p class="view-sub" id="history-sub">Sessões e atividades anteriores</p></div>
+          <div class="view-actions">
+            <div class="segmented" id="history-filters">
+              <button class="filter" data-range="7" type="button">7 dias</button>
+              <button class="filter active" data-range="30" type="button">30 dias</button>
+              <button class="filter" data-range="all" type="button">Tudo</button>
+            </div>
+            <button id="btn-clear-history" class="tool-btn" type="button">Limpar</button>
+          </div>
+        </div>
+        <div class="history-list" id="history-list"></div>
+        <div class="empty-state hidden" id="history-empty"><svg class="icon"><use href="#i-history"/></svg><p>Nenhuma sessão registrada ainda.</p></div>
+      </section>
+
+      <section class="view" id="view-stats">
+        <div class="view-head">
+          <div><h1 class="view-title" id="stats-title">Estatísticas</h1><p class="view-sub" id="stats-sub">Indicadores de desempenho</p></div>
+        </div>
+        <div class="stat-grid four">
+          <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-history"/></svg></span><span class="stat-value" id="stats-sessions">0</span><span class="stat-label" id="stats-sessions-label">Sessões</span></div>
+          <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-orb"/></svg></span><span class="stat-value" id="stats-orbs-gained">0</span><span class="stat-label" id="stats-orbs-gained-label">Orbs ganhas</span></div>
+          <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-check"/></svg></span><span class="stat-value" id="stats-quests-done">0</span><span class="stat-label" id="stats-quests-done-label">Missões concluídas</span></div>
+          <div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-warn"/></svg></span><span class="stat-value" id="stats-failures">0</span><span class="stat-label" id="stats-failures-label">Falhas</span></div>
+        </div>
+        <div class="charts-grid">
+          <section class="panel chart-panel"><div class="panel-head"><h2 class="section-title" id="stats-orbs-chart-title">Orbs por sessão</h2></div><div class="chart" id="stats-orbs-chart"></div></section>
+          <section class="panel chart-panel"><div class="panel-head"><h2 class="section-title" id="stats-quests-chart-title">Missões concluídas por sessão</h2></div><div class="chart" id="stats-quests-chart"></div></section>
+          <section class="panel chart-panel wide"><div class="panel-head"><h2 class="section-title" id="stats-distribution-title">Distribuição de estados das missões</h2></div><div class="distribution" id="stats-distribution"></div></section>
+        </div>
+      </section>
+
+      <section class="view" id="view-console">
+        <div class="view-head">
+          <div><h1 class="view-title" id="console-page-title">Console</h1><p class="view-sub" id="console-page-sub">Logs e diagnóstico</p></div>
+          <div class="view-actions">
+            <div class="search"><svg class="icon"><use href="#i-search"/></svg><input id="console-search" type="text" placeholder="Pesquisar logs" /></div>
+            <select id="console-level" class="select">
+              <option value="all">Tudo</option>
+              <option value="info">INFO</option>
+              <option value="success">SUCCESS</option>
+              <option value="warning">WARNING</option>
+              <option value="error">ERROR</option>
+              <option value="debug">DEBUG</option>
+            </select>
+            <button id="console-pause" class="tool-btn" type="button">Pausar</button>
+            <button id="console-export" class="tool-btn" type="button">Exportar TXT</button>
+            <button id="btn-copy" class="tool-btn" type="button">Copiar</button>
+            <button id="btn-clear" class="tool-btn" type="button">Limpar</button>
+          </div>
+        </div>
+        <section class="panel console">
+          <div class="console-head">
+            <div class="console-title-wrap"><svg class="icon console-icon"><use href="#i-terminal"/></svg><h2 id="console-title">Console</h2><span class="console-count" id="console-count">0</span></div>
+            <div class="segmented" role="group">
+              <button class="filter active" data-filter="all" type="button">Tudo</button>
+              <button class="filter" data-filter="ok" type="button">OK</button>
+              <button class="filter" data-filter="err" type="button">Erro</button>
+            </div>
+          </div>
+          <div id="log" class="log" aria-live="polite"><div id="log-empty" class="log-empty">Sem mensagens ainda.</div></div>
+        </section>
+      </section>      <section class="view" id="view-settings">
+        <div class="view-head">
+          <div><h1 class="view-title" id="settings-title">Configurações</h1><p class="view-sub" id="settings-sub">Personalize o Alya</p></div>
+        </div>
+        <div class="settings-grid">
+          <section class="panel settings-card">
+            <div class="panel-head"><h2 class="section-title" id="set-appearance-title">Aparência</h2></div>
+            <div class="setting"><span class="setting-label" id="set-theme-label">Tema</span>
+              <div class="segmented" id="theme-choices">
+                <button class="filter" data-theme-choice="light" type="button">Claro</button>
+                <button class="filter" data-theme-choice="dark" type="button">Escuro</button>
+                <button class="filter active" data-theme-choice="auto" type="button">Automático</button>
+              </div>
+            </div>
+            <div class="setting"><span class="setting-label" id="set-accent-label">Cor de destaque</span>
+              <div class="swatches" id="accent-choices">
+                <button class="swatch active" data-accent="lilac" type="button" style="--sw:#8B83E9" aria-label="Lilás"></button>
+                <button class="swatch" data-accent="blue" type="button" style="--sw:#718FEA" aria-label="Azul"></button>
+                <button class="swatch" data-accent="rose" type="button" style="--sw:#D97BA6" aria-label="Rosa"></button>
+                <button class="swatch" data-accent="mint" type="button" style="--sw:#4FAE9E" aria-label="Verde"></button>
+              </div>
+            </div>
+            <div class="setting"><span class="setting-label" id="set-density-label">Densidade</span>
+              <div class="segmented" id="density-choices">
+                <button class="filter active" data-density-choice="comfortable" type="button">Confortável</button>
+                <button class="filter" data-density-choice="compact" type="button">Compacta</button>
+              </div>
+            </div>
+            <div class="setting"><span class="setting-label" id="set-motion-label">Animações</span><label class="switch"><input id="set-motion" type="checkbox" checked /><span class="track"></span></label></div>
+          </section>
+
+          <section class="panel settings-card">
+            <div class="panel-head"><h2 class="section-title" id="set-app-title">Aplicativo</h2></div>
+            <div class="setting"><span class="setting-label" id="set-lang-label">Idioma</span>
+              <select id="set-lang" class="select"><option value="pt">Português</option><option value="en">English</option></select>
+            </div>
+            <div class="setting"><span class="setting-label" id="set-version-label">Versão</span><span class="setting-value" id="set-version">v1.0.0</span></div>
+            <div class="setting"><span class="setting-label" id="set-window-label">Comportamento da janela</span><span class="setting-value">Frameless, tamanho lembrado</span></div>
+            <div class="setting"><span class="setting-label" id="set-startup-label">Inicialização</span><span class="setting-value">Manual</span></div>
+            <button id="btn-open-data" class="btn" type="button"><svg class="icon"><use href="#i-folder"/></svg><span id="btn-open-data-label">Abrir pasta de dados</span></button>
+          </section>
+
+          <section class="panel settings-card">
+            <div class="panel-head"><h2 class="section-title" id="set-notifications-title">Notificações</h2></div>
+            <div class="setting"><span class="setting-label">Ativar notificações</span><label class="switch"><input id="set-notif-enabled" type="checkbox" checked /><span class="track"></span></label></div>
+            <div class="setting"><span class="setting-label">Sessão iniciada/pausada</span><label class="switch"><input id="set-notif-session" type="checkbox" checked /><span class="track"></span></label></div>
+            <div class="setting"><span class="setting-label">Missão concluída</span><label class="switch"><input id="set-notif-quest" type="checkbox" checked /><span class="track"></span></label></div>
+            <div class="setting"><span class="setting-label">Erros de conexão</span><label class="switch"><input id="set-notif-errors" type="checkbox" checked /><span class="track"></span></label></div>
+            <div class="setting"><span class="setting-label">Nova missão identificada</span><label class="switch"><input id="set-notif-newQuest" type="checkbox" checked /><span class="track"></span></label></div>
+          </section>
+
+          <section class="panel settings-card">
+            <div class="panel-head"><h2 class="section-title" id="set-data-title">Dados</h2></div>
+            <p class="settings-note">Configurações, histórico e saldo ficam salvos localmente. Nada de credenciais é armazenado.</p>
+            <div class="settings-buttons">
+              <button id="btn-export-settings" class="btn" type="button"><svg class="icon"><use href="#i-export"/></svg>Exportar configurações</button>
+              <button id="btn-import-settings" class="btn" type="button"><svg class="icon"><use href="#i-import"/></svg>Importar configurações</button>
+              <button id="btn-backup" class="btn" type="button"><svg class="icon"><use href="#i-export"/></svg>Criar backup</button>
+              <button id="btn-restore" class="btn" type="button"><svg class="icon"><use href="#i-import"/></svg>Restaurar backup</button>
+              <button id="btn-reset-settings" class="btn danger-btn" type="button"><svg class="icon"><use href="#i-trash"/></svg>Redefinir tudo</button>
+            </div>
+            <input id="import-file" type="file" accept="application/json" class="hidden" />
+            <input id="restore-file" type="file" accept="application/json" class="hidden" />
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <span class="footer-handle discord"><svg class="icon"><use href="#i-discord"/></svg>@lovealya._</span>
+    <span class="footer-dot" aria-hidden="true">✦</span>
+    <span class="footer-handle">@WTmiguel_</span>
+  </footer>
+
+  <div id="finish" class="finish hidden">
+    <div class="finish-card">
+      <span class="finish-mark"><svg class="icon"><use href="#i-spark"/></svg></span>
+      <h2 id="fin-title">Tudo pronto!</h2>
+      <p id="fin-text"></p>
+      <div class="finish-orbs"><img src="assets/orbs.gif" alt="" class="orbs-gif" /><span id="fin-orbs">0</span></div>
+      <button id="fin-ok" class="btn primary" type="button">Fechar</button>
+    </div>
+  </div>
+
+  <aside id="notif-drawer" class="drawer hidden">
+    <div class="drawer-head"><h2 id="notif-title">Notificações</h2><div class="drawer-actions"><button id="notif-clear" class="tool-btn" type="button">Limpar</button><button id="notif-close" class="icon-btn" type="button"><svg class="icon"><use href="#i-close"/></svg></button></div></div>
+    <div class="drawer-list" id="notif-list"></div>
+    <div class="drawer-empty" id="notif-empty">Nenhuma notificação.</div>
+  </aside>
+
+  <div id="diagnose" class="finish hidden">
+    <div class="finish-card diagnose-card">
+      <span class="finish-mark"><svg class="icon"><use href="#i-directive"/></svg></span>
+      <h2 id="diagnose-title">Diagnóstico</h2>
+      <p id="diagnose-sub">Verificações reais do estado do aplicativo.</p>
+      <div class="diagnose-list" id="diagnose-list"></div>
+      <div class="diagnose-actions"><button id="diagnose-run" class="btn" type="button">Executar de novo</button><button id="diagnose-close" class="btn primary" type="button">Fechar</button></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
