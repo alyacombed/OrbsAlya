@@ -4,6 +4,10 @@ Automação de quests do Discord para ganhar **Orbs**, em um app desktop Electro
 
 O Alya aceita, completa e resgata as quests do Discord enquanto você fica AFK. Ele **não pede token**: relança o seu próprio Discord com uma porta de depuração e injeta a engine na página, então todas as requisições são feitas pela sua própria sessão.
 
+> **Discord Orbs bot / quest automation for Windows.** Alya accepts, completes and claims Discord Quests automatically while you are AFK, in a premium Electron desktop UI.
+
+**Palavras-chave:** bot de orbs, discord orbs, quests do discord, automação de quests, orb farming, discord bot, electron, windows.
+
 ## Recursos
 
 - **Painel** com cards em tempo real: missões concluídas, disponíveis, em andamento, indisponíveis, Orbs atuais, Orbs potenciais, ganhos na sessão e tempo de execução.
